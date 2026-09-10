@@ -74,6 +74,6 @@ erDiagram
 - Results for each query (screenshot or CSV export)
 - Your write-up paragraphs
 
-**Deadline: 27 September 2026.** Late work without prior arrangement is not marked.
+**Deadline: 14 September 2026.** Late work without prior arrangement is not marked.
 
 This is Project 1. It feeds directly into the capstone (`BrightLearn_Snowflake_Capstone.md`), which assumes you can already load and join data in Snowflake on your own.
